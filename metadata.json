@@ -1,0 +1,6 @@
+{
+  "name": "Hasta-Kala Shop",
+  "description": "AI-powered billing and analytics app for local artisans and small craft sellers to track sales, manage inventory, and get business insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
